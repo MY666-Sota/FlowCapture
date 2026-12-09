@@ -1,0 +1,51 @@
+node_modules/
+dist/
+.turbo/
+.env
+.env.local
+*.log
+coverage/
+playwright-report/
+test-results/
+artifacts/
+storage/local/
+.cascade-dev/
+.cascade-smoke/
+.cache/
+client_execution_package.json
+exchange_envelope.json
+replay-bundle.tar.gz
+/colleague-bundle-*/
+/colleague-bundle-*.tar.gz
+backend/.cache/
+/.tmp-go-cache/
+/.tooling/
+backend/.tmp-go-cache/
+backend/.tmp-go-tmp/
+.go-cache/
+.tmp-go-build-cache/
+.tmp-go-modcache/
+.tmp-h3-go-build-cache/
+.tmp-h3-go-work/
+.tmp-go-work/
+backend/.tmp-go-work/
+backend/*.test.exe
+backend/tospreflight.exe
+backend/bin/
+.gocache/
+.gotmp/
+backend/cmd/wails-desktop/build/bin/
+backend/cmd/wails-desktop/frontend/wailsjs/
+.DS_Store
+# superpowers skill artifacts — local only, never push
+docs/superpowers/
+.superpowers/
+
+# Local Browser Agent diagnostics and generated binaries.
+/backend/tmp/
+/tmp/
+/test-runs/
+
+# Retained local-only legacy Exchange acceptance diagnostic; the formal App
+# production path is Browser Agent Direct v1.
+/backend/internal/app/app_formal_e2e_test.go
